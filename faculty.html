@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>南陵大學｜師資介紹</title>
+  <link rel="stylesheet" href="assets/style.css" />
+  <script defer src="assets/app.js"></script>
+</head>
+<body data-page="faculty">
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="index.html">南陵大學</a>
+      <nav class="nav">
+        <a href="index.html">首頁</a>
+        <a href="news.html">校園公告</a>
+        <a href="map.html">校園地圖</a>
+        <a href="faculty.html" class="active">師資介紹</a>
+        <a href="archive.html">校史檔案</a>
+        <a href="ending.html">真相入口</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="page-head">
+        <h1>師資介紹</h1>
+        <p>本校擁有優秀師資，致力於教學研究與學生輔導。</p>
+      </div>
+
+      <div class="card-grid two">
+        <article class="card">
+          <span class="badge">心理學系</span>
+          <h3>周啟文 教授</h3>
+          <p>
+            專長：認知心理、創傷記憶、心理諮商<br />
+            現職：學生諮商中心主任
+          </p>
+          <p>
+            研究主題包含記憶重建、群體心理與壓力創傷處理。
+          </p>
+          <button class="btn small" id="openProfessorFile">查看研究計畫</button>
+        </article>
+
+        <article class="card">
+          <span class="badge">中文系</span>
+          <h3>陳映荷 教授</h3>
+          <p>專長：現代文學、敘事學、校園文史整理。</p>
+        </article>
+      </div>
+
+      <div id="professorFileBox" class="hidden-box">
+        <h2>研究計畫摘要</h2>
+        <p>
+          計畫名稱：群體創傷後的記憶整合研究<br />
+          編號：PSY-MEM-13
+        </p>
+        <p class="story-text">
+          研究紀錄提及：「初始樣本為 12 名學生，但最終觀察名單中出現
+          <strong>第 13 名學生</strong>。其資料無法對應學籍系統。」
+        </p>
+        <button class="btn" data-clue="student13">記下這條線索</button>
+      </div>
+
+      <div class="notice mt24">
+        <strong>提示：</strong>
+        這裡可以獲得與「學生人數」相關的線索。
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <span>© 2026 南陵大學 Nanling University</span>
+      <span id="progressMini">線索讀取中...</span>
+    </div>
+  </footer>
+
+  <!-- 最後一段線索不是12，而是13。 -->
+</body>
+</html>s

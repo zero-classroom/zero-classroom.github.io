@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>南陵大學｜校園公告</title>
+  <link rel="stylesheet" href="assets/style.css" />
+  <script defer src="assets/app.js"></script>
+</head>
+<body data-page="news">
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="index.html">南陵大學</a>
+      <nav class="nav">
+        <a href="index.html">首頁</a>
+        <a href="news.html" class="active">校園公告</a>
+        <a href="map.html">校園地圖</a>
+        <a href="faculty.html">師資介紹</a>
+        <a href="archive.html">校史檔案</a>
+        <a href="ending.html">真相入口</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="page-head">
+        <h1>校園公告</h1>
+        <p>請留意本校最新通知與各項校務資訊。</p>
+      </div>
+
+      <div class="card-grid">
+        <article class="card">
+          <span class="badge">總務處</span>
+          <h3>舊教學大樓四樓封閉公告</h3>
+          <p>
+            因配合電力與消防設備檢修，舊教學大樓四樓將持續封閉，
+            非相關人員請勿進入。
+          </p>
+          <button class="btn small" id="openFloorNotice">閱讀全文</button>
+        </article>
+
+        <article class="card">
+          <span class="badge">教務處</span>
+          <h3>期中考試教室異動通知</h3>
+          <p>部分課程因設備維護調整教室，請師生依系統公告為準。</p>
+        </article>
+
+        <article class="card">
+          <span class="badge">學務處</span>
+          <h3>夜間校園安全宣導</h3>
+          <p>夜間請同學避免單獨前往偏僻區域，如有需要請聯絡校安中心。</p>
+        </article>
+      </div>
+
+      <div id="floorNoticeBox" class="hidden-box">
+        <h2>舊教學大樓四樓封閉公告</h2>
+        <p>
+          公告日期：2026/10/24<br />
+          封閉範圍：舊教學大樓 <strong>四樓</strong> 全區域<br />
+          原因：天花板漏水、照明異常、走廊盡頭空間不明
+        </p>
+        <p class="story-text">
+          附註：夜間巡邏回報指出，四樓盡頭偶爾出現一扇未列於平面圖上的門。
+          相關影像已移交校安中心，不對外公開。
+        </p>
+        <button class="btn" data-clue="floor4">記下這條線索</button>
+      </div>
+
+      <div class="notice mt24">
+        <strong>提示：</strong>
+        這裡可以獲得與「樓層」相關的線索。
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <span>© 2026 南陵大學 Nanling University</span>
+      <span id="progressMini">線索讀取中...</span>
+    </div>
+  </footer>
+
+  <!-- 線索之一：不存在的教室，出現在四樓。 -->
+</body>
+</html>

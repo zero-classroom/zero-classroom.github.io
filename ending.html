@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>南陵大學｜真相入口</title>
+  <link rel="stylesheet" href="assets/style.css" />
+  <script defer src="assets/app.js"></script>
+</head>
+<body data-page="ending">
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="index.html">南陵大學</a>
+      <nav class="nav">
+        <a href="index.html">首頁</a>
+        <a href="news.html">校園公告</a>
+        <a href="map.html">校園地圖</a>
+        <a href="faculty.html">師資介紹</a>
+        <a href="archive.html">校史檔案</a>
+        <a href="ending.html" class="active">真相入口</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="page-head">
+        <h1>真相入口</h1>
+        <p>你已經找到零號教室的入口。接下來，請做出你的選擇。</p>
+      </div>
+
+      <section id="endingLockedBox" class="card">
+        <h2>尚未解鎖</h2>
+        <p>
+          你還沒有進入封存檔案。請先前往「校史檔案」輸入正確密碼。
+        </p>
+        <a class="btn" href="archive.html">前往校史檔案</a>
+      </section>
+
+      <section id="endingContent" class="hidden-box">
+        <div class="card">
+          <h2>最終紀錄</h2>
+          <p>
+            你來到了零號教室門前。門後，有12段被竄改的記憶，
+            還有那名不存在於學籍中的第13名學生。
+          </p>
+          <p>
+            你現在可以選擇：
+          </p>
+
+          <div class="card-grid three">
+            <article class="card option-card">
+              <h3>結局一：公開真相</h3>
+              <p>將所有資料公開，讓校方隱瞞的實驗真相重見天日。</p>
+              <button class="btn" data-ending="truth">選擇此結局</button>
+            </article>
+
+            <article class="card option-card">
+              <h3>結局二：保留記憶</h3>
+              <p>關閉檔案，讓零號教室繼續存在，讓某些人至少還能被記得。</p>
+              <button class="btn" data-ending="memory">選擇此結局</button>
+            </article>
+
+            <article id="hiddenEndingOption" class="card option-card hidden">
+              <h3>隱藏結局：第零人</h3>
+              <p>拒絕被校方與零號教室定義，決定保留真正的自己。</p>
+              <button class="btn" data-ending="self">選擇此結局</button>
+            </article>
+          </div>
+        </div>
+
+        <section id="endingResultBox" class="card mt24">
+          <h2>結局內容</h2>
+          <div id="endingResultText">
+            尚未選擇結局。
+          </div>
+        </section>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <span>© 2026 南陵大學 Nanling University</span>
+      <span id="progressMini">線索讀取中...</span>
+    </div>
+  </footer>
+</body>
+</html>s

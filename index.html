@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>南陵大學｜官方網站</title>
+  <link rel="stylesheet" href="assets/style.css" />
+  <script defer src="assets/app.js"></script>
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="index.html">南陵大學</a>
+      <nav class="nav">
+        <a href="index.html" class="active">首頁</a>
+        <a href="news.html">校園公告</a>
+        <a href="map.html">校園地圖</a>
+        <a href="faculty.html">師資介紹</a>
+        <a href="archive.html">校史檔案</a>
+        <a href="ending.html">真相入口</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">NANLING UNIVERSITY</p>
+          <h1>歡迎來到南陵大學</h1>
+          <p class="lead">
+            本校創校六十餘年，致力於教學、研究與全人教育。
+            近期因舊教學大樓整修，部分區域將暫停開放。
+          </p>
+          <div class="hero-actions">
+            <a class="btn" href="news.html">查看最新公告</a>
+            <a class="btn btn-ghost" href="archive.html">進入校史檔案</a>
+          </div>
+        </div>
+
+        <aside class="info-panel">
+          <h3>玩家進度</h3>
+          <p id="progressText">已找到線索：0 / 3</p>
+          <div class="progress-bar">
+            <span id="progressFill"></span>
+          </div>
+          <ul id="clueList" class="clue-list"></ul>
+          <button id="resetGameBtn" class="btn btn-danger small">重置遊戲進度</button>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="notice">
+          <strong>系統公告：</strong>
+          舊教學大樓四樓將於本週持續封閉，請同學勿擅自進入。
+        </div>
+
+        <div class="card-grid three">
+          <article class="card">
+            <h3>校園公告</h3>
+            <p>查看停課、整修、行政通知與失物招領等校園資訊。</p>
+            <a class="text-link" href="news.html">前往公告頁</a>
+          </article>
+
+          <article class="card">
+            <h3>校園地圖</h3>
+            <p>查詢各棟大樓、樓層教室與行政辦公室位置。</p>
+            <a class="text-link" href="map.html">前往校園地圖</a>
+          </article>
+
+          <article class="card">
+            <h3>師資介紹</h3>
+            <p>查看各系所教師、研究計畫與學術成就。</p>
+            <a class="text-link" href="faculty.html">前往師資介紹</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section muted">
+      <div class="container two-col">
+        <div class="card">
+          <h2>關於南陵大學</h2>
+          <p>
+            南陵大學以人文、科學與社會關懷為核心，提供完整的大學教育與研究資源。
+            本校持續推動校園數位化，並完整保存校史資料，供全校師生查閱。
+          </p>
+        </div>
+
+        <div class="card">
+          <h2>提示</h2>
+          <p>
+            這是一個學校網站形式的解謎遊戲。你需要在各個頁面中尋找線索，
+            蒐集足夠資訊後，前往「校史檔案」輸入正確密碼，最後進入結局。
+          </p>
+          <p class="hint">
+            提示：密碼由三段資訊組成，順序是：
+            <strong>教室編號 → 樓層 → 學生人數</strong>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <span>© 2026 南陵大學 Nanling University</span>
+      <span>校務系統維護中</span>
+    </div>
+  </footer>
+
+  <!-- 提示：真正的教室不在地圖上，但它確實屬於某一層。 -->
+</body>
+</html>

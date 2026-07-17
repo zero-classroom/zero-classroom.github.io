@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>南陵大學｜校史檔案</title>
+  <link rel="stylesheet" href="assets/style.css" />
+  <script defer src="assets/app.js"></script>
+</head>
+<body data-page="archive">
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="index.html">南陵大學</a>
+      <nav class="nav">
+        <a href="index.html">首頁</a>
+        <a href="news.html">校園公告</a>
+        <a href="map.html">校園地圖</a>
+        <a href="faculty.html">師資介紹</a>
+        <a href="archive.html" class="active">校史檔案</a>
+        <a href="ending.html">真相入口</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="page-head">
+        <h1>校史檔案</h1>
+        <p>查詢歷年校史、研究紀錄與封存資料。</p>
+      </div>
+
+      <div class="card-grid two">
+        <section class="card">
+          <h2>檔案搜尋</h2>
+          <p>可輸入關鍵字：零號教室、周啟文、蘇婉寧、第十三名學生</p>
+
+          <div class="search-row">
+            <input type="text" id="archiveSearchInput" placeholder="請輸入關鍵字..." />
+            <button class="btn small" id="archiveSearchBtn">搜尋</button>
+          </div>
+
+          <div id="archiveSearchResult" class="search-result muted-box">
+            尚未搜尋。
+          </div>
+        </section>
+
+        <section class="card">
+          <h2>解謎提示</h2>
+          <p>請先從其他頁面蒐集三段線索，並依序組成密碼：</p>
+          <ol class="hint-list">
+            <li>教室編號</li>
+            <li>樓層</li>
+            <li>學生人數</li>
+          </ol>
+          <div id="archiveClueStatus" class="muted-box"></div>
+        </section>
+      </div>
+
+      <section class="card mt24">
+        <h2>封存檔案解鎖</h2>
+        <p>輸入正確密碼後，可進入最終資料頁。</p>
+        <form id="archivePasswordForm" class="password-form">
+          <input type="password" id="archivePasswordInput" placeholder="請輸入密碼" />
+          <button class="btn" type="submit">解鎖</button>
+        </form>
+        <p id="archivePasswordMsg" class="form-msg"></p>
+      </section>
+
+      <section id="dossierBox" class="card mt24 hidden-box">
+        <h2>封存檔案：零號教室</h2>
+        <p>
+          24年前，心理學系曾秘密進行一項「集體記憶干預計畫」。
+          實驗地點記載於舊教學大樓四樓，但正式地圖未標示該空間。
+        </p>
+        <p>
+          原始名單共有12名學生，但在後續紀錄中，始終反覆出現第13名學生。
+          該學生沒有學號，沒有正式照片，卻存在於實驗觀察筆記之中。
+        </p>
+        <p class="story-text">
+          校方之後刪改檔案，將該空間從系統中抹除，僅留下零散線索：
+          <strong>0、4、13</strong>。
+        </p>
+        <div class="notice">
+          真相已解鎖。請前往「真相入口」決定你的結局。
+        </div>
+        <div class="mt16">
+          <a class="btn" href="ending.html">前往真相入口</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <span>© 2026 南陵大學 Nanling University</span>
+      <span id="progressMini">線索讀取中...</span>
+    </div>
+  </footer>
+
+  <!-- 密碼順序不是4-0-13，而是教室編號→樓層→學生人數 -->
+</body>
+</html>s

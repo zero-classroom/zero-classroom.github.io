@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>南陵大學｜校園地圖</title>
+  <link rel="stylesheet" href="assets/style.css" />
+  <script defer src="assets/app.js"></script>
+</head>
+<body data-page="map">
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="index.html">南陵大學</a>
+      <nav class="nav">
+        <a href="index.html">首頁</a>
+        <a href="news.html">校園公告</a>
+        <a href="map.html" class="active">校園地圖</a>
+        <a href="faculty.html">師資介紹</a>
+        <a href="archive.html">校史檔案</a>
+        <a href="ending.html">真相入口</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="page-head">
+        <h1>校園地圖</h1>
+        <p>請選擇大樓與樓層，查看教室與行政空間分布。</p>
+      </div>
+
+      <div class="card">
+        <h2>舊教學大樓</h2>
+        <p>點選不同樓層查看平面圖。</p>
+
+        <div class="floor-tabs">
+          <button class="floor-btn active" data-floor-target="floor1">1F</button>
+          <button class="floor-btn" data-floor-target="floor2">2F</button>
+          <button class="floor-btn" data-floor-target="floor3">3F</button>
+          <button class="floor-btn" data-floor-target="floor4">4F</button>
+        </div>
+
+        <div id="floor1" class="floor-panel active">
+          <div class="room-grid">
+            <div class="room">101</div>
+            <div class="room">102</div>
+            <div class="room">103</div>
+            <div class="room">104</div>
+          </div>
+        </div>
+
+        <div id="floor2" class="floor-panel">
+          <div class="room-grid">
+            <div class="room">201</div>
+            <div class="room">202</div>
+            <div class="room">203</div>
+            <div class="room">204</div>
+          </div>
+        </div>
+
+        <div id="floor3" class="floor-panel">
+          <div class="room-grid">
+            <div class="room">301</div>
+            <div class="room">302</div>
+            <div class="room">303</div>
+            <div class="room">304</div>
+          </div>
+        </div>
+
+        <div id="floor4" class="floor-panel">
+          <div class="room-grid">
+            <div class="room">401</div>
+            <div class="room">402</div>
+            <div class="room">403</div>
+            <div class="room">404</div>
+            <button class="room room-secret" id="secretRoomBtn">？</button>
+          </div>
+          <p class="hint mt16">
+            四樓走廊盡頭似乎還有一個沒有標示的空間……
+          </p>
+        </div>
+
+        <div id="room0Box" class="hidden-box">
+          <h3>未標示空間資料</h3>
+          <p>
+            系統讀取錯誤……<br />
+            教室編號：<strong>0</strong><br />
+            名稱：零號教室
+          </p>
+          <p class="story-text">
+            這間教室沒有出現在正式圖面上，卻一直存在於維修紀錄裡。
+          </p>
+          <button class="btn" data-clue="room0">記下這條線索</button>
+        </div>
+      </div>
+
+      <div class="notice mt24">
+        <strong>提示：</strong>
+        這裡可以獲得與「教室編號」相關的線索。
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <span>© 2026 南陵大學 Nanling University</span>
+      <span id="progressMini">線索讀取中...</span>
+    </div>
+  </footer>
+
+  <!-- 看不見的教室，其編號應該是最前面的那一個。 -->
+</body>
+</html>
